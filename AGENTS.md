@@ -1,4 +1,4 @@
-Frozen until the owner overrides the default kill: only the next@16.4.3 security bump. Call source: `~/Everything/dev/products/decision.md` (labs under the November bet).
+Frozen until the owner overrides the default kill: only the next@16.4.3 security bump. Call source: `~/Everything/dev/products/extras/decision.md` (labs under the November bet).
 
 # AGENTS.md
 
